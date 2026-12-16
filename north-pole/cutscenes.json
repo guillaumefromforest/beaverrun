@@ -1,0 +1,103 @@
+{
+ "intro": {
+  "scene": "rooftops",
+  "lines": [
+   "Who checks the lists?",
+   "Who's been naughty or nice?",
+   "The beaver does, with his team."
+  ]
+ },
+ "levels": [
+  {
+   "id": 1,
+   "title": "The Lists",
+   "advent_day": 18,
+   "scene": "mailroom",
+   "team": "squirrels",
+   "workflow": "Reconciliation",
+   "goal": "Each child appears on the list once. Spot the doubles before they reach the workshop.",
+   "clue": "300 letters come from one address: a hollow tree.",
+   "lines": [
+    "300 letters came from one address.",
+    "It's a hollow tree in the forest.",
+    "Find the doubles!"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Naughty or Nice",
+   "advent_day": 19,
+   "scene": "opsroom",
+   "team": "team beavers",
+   "workflow": "KYC & screening",
+   "goal": "Only real, nice children get a present. Check each name against the register and the naughty list.",
+   "clue": "A brand-new name tops the nice list. Its address is the hollow tree.",
+   "lines": [
+    "A new name tops the nice list.",
+    "Nobody has ever seen it.",
+    "Check every name!"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "The Wishes",
+   "advent_day": 21,
+   "scene": "warehouse",
+   "team": "owl",
+   "workflow": "Transaction monitoring",
+   "goal": "Read the wishes and spot the big one split into fifty small ones.",
+   "clue": "All fifty tiny wishes were sent from the hollow tree.",
+   "lines": [
+    "Fifty tiny wishes make one big train.",
+    "Spot the pattern!",
+    "Open the case."
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Know Your Chimney",
+   "advent_day": 22,
+   "scene": "wishes",
+   "team": "seagulls",
+   "workflow": "KYB & address checks",
+   "goal": "Fly over the addresses and check every chimney belongs to a real home.",
+   "clue": "A cottage has 23 chimneys, and every pipe runs to the hollow tree.",
+   "lines": [
+    "This house has 23 chimneys.",
+    "It's not a castle.",
+    "Check every address!"
+   ]
+  }
+ ],
+ "boss": {
+  "title": "Christmas Eve",
+  "advent_day": 24,
+  "scenes": [
+   "alps",
+   "hollowtree",
+   "rooftops"
+  ],
+  "workflow": "Case investigation",
+  "goal": "The sleigh is in the air. Link the four clues, follow the paw prints from the hollow tree and stop the raccoon at the chimney before he grabs a present.",
+  "lines": [
+   "It is Christmas Eve.",
+   "Every clue leads to the hollow tree.",
+   "Follow the paw prints!"
+  ]
+ },
+ "ending": {
+  "scene": "rooftops",
+  "lines": [
+   "Raccoon, I know you're there.",
+   "You've been busy this year. That's five gaps you found.",
+   "Yep. Better than last year, and new ones too!",
+   "Why don't you come work for us instead? You'll get honestly earned chocolate, and you can keep the hat."
+  ],
+  "closing": [
+   "Christmas is a critical operation.",
+   "No present unchecked. And no mistake.",
+   "Very Forest Holidays · Forest: workflows for critical operations."
+  ]
+ },
+ "two_level_option": "If the scope is two levels plus the boss, keep levels 1 and 3 (The Lists, The Wishes) and change the ending line to 'That's three gaps you found.'"
+}
